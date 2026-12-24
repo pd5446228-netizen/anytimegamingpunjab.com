@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="ANYTIME GAMING Punjab — your place to play, compete and connect. Explore gaming, VIP membership and tournaments.">
+<title>ANYTIME GAMING | Punjab</title>
+<style>
+:root{--bg:#080808;--panel:#121212;--gold:#d7ad55;--gold2:#f4d58a;--muted:#b7b1a4;--white:#f8f5ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080808ed;border-bottom:1px solid #2a2418;backdrop-filter:blur(12px)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;letter-spacing:1.3px;font-size:18px}.brand span{color:var(--gold)}
+nav{display:flex;gap:25px;font-size:13px;color:#ddd}nav a:hover{color:var(--gold)}
+.menu{display:none;background:none;border:1px solid #66532d;color:var(--gold);padding:8px 12px;border-radius:8px}
+.hero{min-height:610px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 42%,#49371855 0,transparent 38%),linear-gradient(110deg,#080808 25%,#15110b 100%)}
+.hero:after{content:"";position:absolute;right:-5%;top:12%;width:47%;height:75%;border:1px solid #d7ad5533;transform:skew(-12deg);box-shadow:0 0 90px #d7ad5514,inset 0 0 70px #d7ad550b}
+.hero-content{position:relative;z-index:1;max-width:680px;padding:90px 0}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:800}
+h1{font-size:clamp(44px,7vw,82px);line-height:.98;margin:20px 0;letter-spacing:-3px}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{color:#c7c0b3;max-width:540px;font-size:17px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:5px;font-weight:800;font-size:13px;letter-spacing:.5px;border:1px solid var(--gold);transition:.2s}
+.btn.primary{background:var(--gold);color:#100d07}.btn.secondary{color:var(--gold)}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.hero-note{margin-top:48px;color:#8e887d;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+section{padding:88px 0}.section-tag{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.1;margin:12px 0 16px;letter-spacing:-1px}
+.intro{color:var(--muted);max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+.card{background:linear-gradient(145deg,#171717,#0f0f0f);border:1px solid #302819;border-radius:10px;padding:27px;min-height:220px}
+.icon{font-size:28px;color:var(--gold)}.card h3{margin:13px 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.feature-panel{border:1px solid #4a3920;border-radius:12px;padding:34px;background:radial-gradient(circle at 90% 10%,#6a4b1d55,transparent 40%),#111}
+.feature-panel .big{font-size:46px;font-weight:900;color:var(--gold);line-height:1}
+.feature-panel p{color:var(--muted)}
+.perks{padding:0;list-style:none;color:#ded8cc}.perks li{padding:10px 0;border-bottom:1px solid #29251e}.perks li:before{content:"✦";color:var(--gold);margin-right:10px}
+.tournament{background:linear-gradient(110deg,#17130c,#0d0d0d);border-block:1px solid #3a2d19}
+.tournament-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.tournament p{color:var(--muted);max-width:570px}
+.contact-box{background:#121212;border:1px solid #49391f;border-radius:12px;padding:35px;display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.contact-detail{color:var(--muted);font-size:14px}.contact-detail strong{color:var(--gold);display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:17px 0 4px}
+footer{border-top:1px solid #28231a;padding:25px 0;color:#8f897e;font-size:12px}
+footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.small{font-size:12px;color:#8f897e}
+@media(max-width:760px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#0c0c0c;padding:20px 5%;flex-direction:column;border-bottom:1px solid #302819}.menu{display:block}.grid{grid-template-columns:1fr}.split,.contact-box{grid-template-columns:1fr}.tournament-inner{display:block}.hero{min-height:570px}.hero:after{width:65%;right:-25%;opacity:.5}.hero-content{padding:75px 0}section{padding:68px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">ANYTIME <span>GAMING</span></a>
+  <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open');document.querySelector('nav').style.display=document.querySelector('nav').classList.contains('open')?'flex':'none'">MENU</button>
+  <nav><a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a><a href="#vip">VIP MEMBERSHIP</a><a href="#tournaments">TOURNAMENTS</a><a href="#contact">CONTACT</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content">
+  <div class="eyebrow">Your gaming destination · Punjab</div>
+  <h1>PLAY MORE.<br><em>LIVE THE GAME.</em></h1>
+  <p class="lead">Step into the world of gaming at ANYTIME GAMING. Bring your friends, take on new challenges and make every game count.</p>
+  <div class="actions"><a class="btn primary" href="#contact">BOOK YOUR SESSION</a><a class="btn secondary" href="#experience">EXPLORE THE EXPERIENCE</a></div>
+  <div class="hero-note">PLAY · COMPETE · CONNECT</div>
+</div></div></section>
+
+<section id="about"><div class="wrap split">
+  <div><div class="section-tag">Welcome to the zone</div><h2>More than a game.<br><em style="color:var(--gold)">It's your arena.</em></h2>
+  <p class="intro">ANYTIME GAMING / Punjab is a place for players, friends and gaming fans to come together. Whether you're here for a casual session or a competitive match, get ready to make it memorable.</p>
+  <a class="btn secondary" href="#contact">COME PLAY WITH US</a></div>
+  <div class="feature-panel"><div class="big">AG<span style="color:#fff">.</span></div><h3>ANYTIME GAMING</h3><p>A gaming community built around great sessions, friendly competition and unforgettable moments.</p><div class="small">PUNJAB · INDIA</div></div>
+</div></section>
+
+<section id="experience" style="background:#0d0d0d"><div class="wrap">
+  <div class="section-tag">The experience</div><h2>Find your next level.</h2><p class="intro">Bring your squad or come solo. There's always a new challenge waiting.</p>
+  <div class="grid">
+    <article class="card"><div class="icon">◈</div><h3>Console Gaming</h3><p>Enjoy immersive gaming sessions and take on your favourite titles.</p></article>
+    <article class="card"><div class="icon">✦</div><h3>Play With Friends</h3><p>Make it a group session. Challenge your friends and share the fun.</p></article>
+    <article class="card"><div class="icon">⌁</div><h3>Competitive Play</h3><p>Test your skills, join the action and keep an eye out for tournaments.</p></article>
+  </div>
+</div></section>
+
+<section id="vip"><div class="wrap split">
+  <div><div class="section-tag">Level up your visits</div><h2>Enter the <em style="color:var(--gold)">VIP zone.</em></h2>
+  <p class="intro">Ask us about the ANYTIME GAMING VIP Membership Card and its member benefits. Get the details at the gaming centre.</p>
+  <ul class="perks"><li>VIP membership information</li><li>Ask about member-only benefits</li><li>Special gaming offers may be available</li></ul>
+  <p class="small">Membership terms and benefits are subject to confirmation by the centre.</p>
+  <a class="btn primary" href="#contact">ASK ABOUT VIP</a></div>
+  <div class="feature-panel"><div class="section-tag">Membership</div><div class="big" style="font-size:38px;margin:18px 0">VIP ACCESS</div><h3>PLAY. ENJOY. REPEAT.</h3><p>Make your gaming time count. Talk to our team to learn about joining the VIP community.</p></div>
+</div></section>
+
+<section class="tournament" id="tournaments"><div class="wrap tournament-inner">
+  <div><div class="section-tag">Bring your A-game</div><h2>Ready to compete?</h2><p>Watch this space for upcoming gaming tournaments, event announcements and entry details. Follow the centre's official updates for the latest information.</p></div>
+  <a class="btn primary" href="#contact">ASK ABOUT EVENTS</a>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="section-tag">Let's play</div><h2>Visit ANYTIME GAMING.</h2><p class="intro">For bookings, VIP membership details or tournament information, contact the centre.</p>
+  <div class="contact-box">
+    <div><h3>Get in touch</h3><p class="contact-detail">We'd love to help you plan your next gaming session.</p>
+      <div class="contact-detail"><strong>Booking number (Call / WhatsApp)</strong><a href="https://wa.me/919877256645" target="_blank" rel="noopener">9877256645 · Chat on WhatsApp</a></div>
+      <div class="contact-detail"><strong>Location</strong>Bathinda Road, near Happy Arts, Shri Muktsar Sahib, Punjab, India</div>
+      <div class="contact-detail"><strong>Opening hours</strong>Every day · 8:00 AM – 10:00 PM</div>
+    </div>
+    <div><h3>Find us online</h3><p class="contact-detail">Follow ANYTIME GAMING / Punjab for updates, offers and event announcements.</p>
+      <div class="contact-detail"><strong>Instagram</strong><a href="https://www.instagram.com/anytimegaming_punjab?evlk=MWpyamRlYXU2N2lwOQ==" target="_blank" rel="noopener">@anytimegaming_punjab ↗</a></div>
+      <div class="contact-detail"><strong>Booking</strong>Booking: 9877256645 (Call / WhatsApp)</div>
+      <p class="small">Replace any remaining bracketed details with your official business information before publishing.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 ANYTIME GAMING / Punjab. All rights reserved.</span><span>PLAY · COMPETE · CONNECT</span></div></footer>
+</body></html>
